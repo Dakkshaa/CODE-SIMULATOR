@@ -8,9 +8,14 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
   <header class="topbar">
-    <a class="brand" href="#" data-page="home"><span class="brand-mark">&lt;/&gt;</span> CODE<span class="cyan">.</span>SIMULATOR</a>
+    <a class="brand" href="#" data-page="home">
+      <span class="brand-mark">&lt;/&gt;</span>
+      CODE<span class="cyan">.</span>SIMULATOR
+    </a>
     <nav>
       <button class="nav-link active" data-page="home">HOME</button>
       <button class="nav-link" data-page="code">CODE LIBRARY</button>
@@ -22,8 +27,13 @@
   <main>
     <section id="home" class="page active-page">
       <div class="hero">
-        <div class="eyebrow"><span class="pulse"></span> YOUR PERSONAL CODE TRAINING ENVIRONMENT</div>
-        <h1>CODE WITH CONFIDENCE.<br><span class="gradient-text">MASTER THROUGH PRACTICE.</span></h1>
+        <div class="eyebrow">
+          <span class="pulse"></span>
+          YOUR PERSONAL CODE TRAINING ENVIRONMENT
+        </div>
+        <h1>CODE WITH CONFIDENCE.<br>
+          <span class="gradient-text">MASTER THROUGH PRACTICE.</span>
+        </h1>
         <p class="hero-copy">Build recall. Improve accuracy. Get comfortable with every line of code.</p>
         <div class="hero-actions">
           <button class="primary-btn" data-page="code">EXPLORE CODE LIBRARY <span>↗</span></button>
@@ -41,8 +51,13 @@
           <div class="eyebrow">YOUR OWN CODE / CUSTOM PRACTICE</div>
           <h2>PASTE. <span class="gradient-text">PRACTICE.</span> MASTER.</h2>
           <p>Have a program from class or your own notes? Paste it here and practise typing it with the same instant feedback.</p>
-          <div class="custom-points"><span>✓ Your own Python code</span><span>✓ Correct / incorrect character feedback</span><span>✓ Repeat until confident</span></div>
+          <div class="custom-points">
+            <span>✓ Your own Python code</span>
+            <span>✓ Correct / incorrect character feedback</span>
+            <span>✓ Repeat until confident</span>
+          </div>
         </div>
+
         <div class="custom-practice-form">
           <label for="custom-title">PROGRAM NAME <span>(OPTIONAL)</span></label>
           <input id="custom-title" type="text" maxlength="70" placeholder="e.g. Binary search program">
@@ -52,10 +67,23 @@
           <p class="custom-note" id="custom-note">Your code stays in this browser and is not uploaded anywhere.</p>
         </div>
       </section>
+
       <div id="how" class="feature-grid">
-        <article class="feature-card"><div class="feature-icon">⌨</div><h3>OVERLAPPING TYPING</h3><p>Type directly over the faded reference, just like a code recall trainer.</p></article>
-        <article class="feature-card"><div class="feature-icon">◎</div><h3>INSTANT FEEDBACK</h3><p>Correct characters turn white. Mistakes are highlighted in red.</p></article>
-        <article class="feature-card"><div class="feature-icon">◈</div><h3>TEST YOUR MEMORY</h3><p>Practice first, then hide the reference and reproduce the program from memory.</p></article>
+        <article class="feature-card">
+          <div class="feature-icon">⌨</div>
+          <h3>OVERLAPPING TYPING</h3>
+          <p>Type directly over the faded reference, just like a code recall trainer.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">◎</div>
+          <h3>INSTANT FEEDBACK</h3>
+          <p>Correct characters turn white. Mistakes are highlighted in red.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">◈</div>
+          <h3>TEST YOUR MEMORY</h3>
+          <p>Practice first, then hide the reference and reproduce the program from memory.</p>
+        </article>
       </div>
     </section>
 
@@ -65,7 +93,13 @@
         <h2>CODE <span class="gradient-text">LIBRARY</span></h2>
         <p>Select a practical to load its code into the simulator. All practicals are preloaded.</p>
       </div>
-      <div class="class-banner"><div><span class="mini-label">LEARNING TRACK</span><h3>CLASS 12 <span> / COMPUTER SCIENCE</span></h3></div><span class="status-pill">09 PRACTICALS LOADED</span></div>
+      <div class="class-banner">
+        <div>
+          <span class="mini-label">LEARNING TRACK</span>
+          <h3>CLASS 12 <span> / COMPUTER SCIENCE</span></h3>
+        </div>
+        <span class="status-pill">09 PRACTICALS LOADED</span>
+      </div>
       <div id="program-list" class="program-grid"></div>
     </section>
 
@@ -74,31 +108,86 @@
         <button class="back-link" id="back-library">← CODE LIBRARY</button>
         <span class="mode-pill" id="mode-pill">PRACTICE MODE</span>
       </div>
-      <div class="sim-heading"><div><div class="eyebrow" id="sim-number">PRACTICAL 07</div><h2 id="sim-title">PROGRAM TITLE</h2></div><div class="progress-box"><span id="rep-label">PRACTICE 1 / 2</span><div class="progress-track"><div id="progress-fill"></div></div></div></div>
+
+      <div class="sim-heading">
+        <div>
+          <div class="eyebrow" id="sim-number">PRACTICAL 07</div>
+          <h2 id="sim-title">PROGRAM TITLE</h2>
+        </div>
+        <div class="progress-box">
+          <span id="rep-label">PRACTICE 1 / 2</span>
+          <div class="progress-track">
+            <div id="progress-fill"></div>
+          </div>
+        </div>
+      </div>
+
       <div class="editor-shell">
-        <div class="editor-toolbar"><div class="window-dots"><i></i><i></i><i></i></div><span id="editor-file">program.py</span><span class="editor-language">PYTHON 3</span></div>
+        <div class="editor-toolbar">
+          <div class="window-dots"><i></i><i></i><i></i></div>
+          <span id="editor-file">program.py</span>
+          <span class="editor-language">PYTHON 3</span>
+        </div>
         <div class="editor-wrap">
           <pre id="code-reference" aria-hidden="true"></pre>
-          <textarea id="code-input" aria-label="Type the program here" autocomplete="off" autocapitalize="off" spellcheck="false" wrap="off"></textarea>
+          <textarea id="code-input" aria-label="Type the program here"
+            autocomplete="off" autocapitalize="off" spellcheck="false" wrap="off"></textarea>
           <div id="test-feedback" class="test-feedback" aria-hidden="true"></div>
         </div>
       </div>
+
       <div class="sim-controls">
         <div class="sim-hint" id="sim-hint">Type the exact code. Spaces and line breaks matter.</div>
-        <div class="sim-buttons"><button class="ghost-btn" id="reset-btn">RESET</button><button class="primary-btn" id="next-btn">CHECK / CONTINUE →</button></div>
+        <div class="sim-buttons">
+          <button class="ghost-btn" id="reset-btn">RESET</button>
+          <button class="primary-btn" id="next-btn">CHECK / CONTINUE →</button>
+        </div>
       </div>
       <div id="result-panel" class="result-panel hidden"></div>
     </section>
 
     <section id="about" class="page">
       <div class="section-heading">
-        <div class="eyebrow">BEHIND THE INTERFACE</div><h2>ABOUT <span class="gradient-text">THE PROJECT</span></h2>
+        <div class="eyebrow">BEHIND THE INTERFACE</div>
+        <h2>ABOUT <span class="gradient-text">THE PROJECT</span></h2>
       </div>
-      <div class="about-panel"><div class="about-symbol">&lt;/&gt;</div><div><h3>CODE.SIMULATOR</h3><p>A coding practice environment designed to help students learn programs through repetition, accurate typing and memory-based testing.</p><div class="creator-line">CREATED BY <strong>DAKKSHAA</strong></div></div></div>
-      <div class="feedback-panel"><div class="eyebrow">FEEDBACK / YOUR VOICE MATTERS</div><h3>How was your experience?</h3><form id="feedback-form"><label for="rating">How would you rate the website?</label><select id="rating" required><option value="">Choose your answer</option><option>Excellent</option><option>Good</option><option>Average</option><option>Needs improvement</option></select><label for="feedback-note">Any suggestions? (optional)</label><textarea id="feedback-note" rows="3" placeholder="Share your thoughts..."></textarea><button class="primary-btn" type="submit">SUBMIT FEEDBACK ↗</button><p id="feedback-message" class="small-note" aria-live="polite">Feedback is saved in this browser only.</p></form></div>
+
+      <div class="about-panel">
+        <div class="about-symbol">&lt;/&gt;</div>
+        <div>
+          <h3>CODE.SIMULATOR</h3>
+          <p>A coding practice environment designed to help students learn programs through repetition, accurate typing and memory-based testing.</p>
+          <div class="creator-line">CREATED BY <strong>DAKKSHAA</strong></div>
+        </div>
+      </div>
+
+      <div class="feedback-panel">
+        <div class="eyebrow">FEEDBACK / YOUR VOICE MATTERS</div>
+        <h3>How was your experience?</h3>
+        <form id="feedback-form">
+          <label for="rating">How would you rate the website?</label>
+          <select id="rating" required>
+            <option value="">Choose your answer</option>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+            <option>Needs improvement</option>
+          </select>
+          <label for="feedback-note">Any suggestions? (optional)</label>
+          <textarea id="feedback-note" rows="3" placeholder="Share your thoughts..."></textarea>
+          <button class="primary-btn" type="submit">SUBMIT FEEDBACK ↗</button>
+          <p id="feedback-message" class="small-note" aria-live="polite">Feedback is saved in this browser only.</p>
+        </form>
+      </div>
     </section>
   </main>
-  <footer><span>CODE.SIMULATOR</span><span>DESIGNED & BUILT BY DAKKSHAA</span><span>LEARN • PRACTICE • MASTER</span></footer>
+
+  <footer>
+    <span>CODE.SIMULATOR</span>
+    <span>DESIGNED & BUILT BY DAKKSHAA</span>
+    <span>LEARN • PRACTICE • MASTER</span>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
